@@ -1,0 +1,1 @@
+python numerador_pdf.py
